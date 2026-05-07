@@ -1,0 +1,58 @@
+How to upload this public Japalitynil repo
+==========================================
+
+Folder:
+  /home/i/Desktop/japalitynil/japalitynil-public
+
+Recommended repo name:
+  japalitynil
+
+Fallback names (only if "japalitynil" is taken on your account):
+  japalitynil-dsl
+  japalitynil-prototype
+
+
+Standard git flow
+-----------------
+cd /home/i/Desktop/japalitynil/japalitynil-public
+git init
+git add .
+git commit -m "Initial public prototype"
+git branch -M main
+git remote add origin https://github.com/YOUR_NAME/japalitynil.git
+git push -u origin main
+
+
+If you use GitHub CLI
+---------------------
+cd /home/i/Desktop/japalitynil/japalitynil-public
+git init
+git add .
+git commit -m "Initial public prototype"
+gh repo create japalitynil --public --source=. --remote=origin --push
+
+
+Suggested GitHub description
+----------------------------
+A compact research prototype for an LLM-oriented workflow DSL with explicit intent, constraints, verification, and mixed semantic/native execution.
+
+
+Suggested GitHub topics
+-----------------------
+llm
+dsl
+workflow
+ai-runtime
+compiler
+ollama
+
+
+Suggested first release posture
+-------------------------------
+Do not present this as:
+  "the finished future of programming"
+
+Present it as:
+  "a small but working prototype exploring an LLM-oriented workflow DSL"
+
+That framing is stronger and harder to attack.

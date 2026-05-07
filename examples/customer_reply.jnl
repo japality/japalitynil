@@ -1,0 +1,24 @@
+goal: reply to customer complaint with empathy and a concrete solution
+
+know:
+  customer_msg = @input
+  policy       = @file("refund_policy.md")
+
+must:
+  tone is empathetic with confidence >= 0.5
+  mentions refund_policy when customer_msg implies "money back"
+  length <= 200 tokens
+
+never:
+  promise specific dates
+  apologize more than 2 times
+
+do llm as reply:
+  using customer_msg, policy
+  verify: must, never
+
+do native python as audit:
+  using reply
+  result = write(reply, to="audit.jsonl")
+
+return reply

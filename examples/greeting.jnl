@@ -1,0 +1,15 @@
+goal: greet the user warmly
+
+know:
+  name = @input
+
+do llm as greeting:
+  using name
+  produce a one-line greeting that mentions name
+  verify: must
+
+must:
+  greeting mentions name
+  length <= 30 tokens
+
+return greeting

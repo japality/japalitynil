@@ -1,0 +1,7 @@
+@JNL-N/0.2
+G|greet the user warmly
+K|name|$in
+M|greeting mentions name
+M|length <= 30 tokens
+L|greeting|name|M|produce a one-line greeting that mentions name
+R|greeting

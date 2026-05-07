@@ -1,0 +1,45 @@
+GitHub release copy
+===================
+
+Recommended repository name
+---------------------------
+japalitynil
+
+Fallback names
+--------------
+japalitynil-dsl
+japalitynil-prototype
+
+
+Recommended GitHub description
+------------------------------
+A compact research prototype for an LLM-oriented workflow DSL with explicit intent, constraints, verification, and mixed semantic/native execution.
+
+
+Recommended GitHub topics
+-------------------------
+llm
+dsl
+workflow
+ai-runtime
+compiler
+ollama
+
+
+Recommended README opening
+--------------------------
+Japalitynil is a compact research prototype for an LLM-oriented workflow DSL.
+
+It explores a small language/runtime model for making LLM workflows explicit, structured, and executable.
+
+This public repository focuses on a minimal core: syntax, IR, planning, execution, verification, and a small CLI.
+
+
+Recommended short pitch
+-----------------------
+Japalitynil is a small but working prototype exploring how LLM workflows can be expressed with explicit goals, constraints, verification, and mixed semantic/native execution.
+
+
+Recommended company line
+------------------------
+Published by Japality Limited.
