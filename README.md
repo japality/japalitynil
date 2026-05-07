@@ -85,9 +85,9 @@ representation that the runtime and downstream tooling can rely on.
 
 A workflow is built from typed steps:
 
-- `do llm` — semantic, language-heavy work executed by an LLM provider
-- `do native` — exact computation executed by a sandboxed Python step
-- `do tool` — calls into a registered external tool
+- `do llm` - semantic, language-heavy work executed by an LLM provider
+- `do native` - exact computation executed by a sandboxed Python step
+- `do tool` - calls into a registered external tool
 
 Constraints declared with `must` and `never` are checked by the verifier after
 each LLM step; failed constraints can trigger a guided retry with feedback.
@@ -163,9 +163,9 @@ jnl run examples/customer_reply.jnl \
 
 ## Examples
 
-- `examples/greeting.jnl` — minimal program covering `goal`, `know`, `must`,
+- `examples/greeting.jnl` - minimal program covering `goal`, `know`, `must`,
   `do llm`, `verify`, and `return`.
-- `examples/customer_reply.jnl` — file-loaded context via `@file`,
+- `examples/customer_reply.jnl` - file-loaded context via `@file`,
   `must` / `never` constraints, a verified LLM step, and a `do native python`
   audit step.
 
@@ -189,6 +189,6 @@ pytest -q
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MIT - see [`LICENSE`](LICENSE).
 
 Copyright (c) 2026 Japality Limited.
