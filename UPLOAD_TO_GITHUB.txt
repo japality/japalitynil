@@ -19,7 +19,7 @@ git init
 git add .
 git commit -m "Initial public prototype"
 git branch -M main
-git remote add origin https://github.com/YOUR_NAME/japalitynil.git
+git remote add origin https://github.com/japality/japalitynil.git
 git push -u origin main
 
 

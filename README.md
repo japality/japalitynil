@@ -111,7 +111,7 @@ each LLM step; failed constraints can trigger a guided retry with feedback.
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_NAME/japalitynil.git
+git clone https://github.com/japality/japalitynil.git
 cd japalitynil
 pip install .
 ```
